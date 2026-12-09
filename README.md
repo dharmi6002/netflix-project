@@ -1,4 +1,6 @@
-https://drive.google.com/file/d/1KGXKzLf3mcQJTgZEnKKtac7Uzg6FhBO9/view?usp=sharing
+live url link: https://vercel.com/dharmi2/netflix-project-netflix
+
+explanation-video: https://drive.google.com/file/d/1KGXKzLf3mcQJTgZEnKKtac7Uzg6FhBO9/view?usp=sharing
 
 Netflix Homepage Clone 🎬
 
